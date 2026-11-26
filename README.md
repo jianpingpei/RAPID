@@ -75,11 +75,11 @@ curve files and writes one PDF and one PNG per figure.
 Expected spot values after rebuilding (also printed by the script):
 
 ```text
-Table 3, RAPID C4, Qwen3-14B/0.6B      25.52 tok/s
-Table 4, RAPID C4, Qwen3-14B/0.6B      90.4 ms/token
-Table 5, RAPID Qwen3-14B/0.6B          7.00 J/token
-RAPID five-dataset mean throughput    24.57 / 13.78 / 20.33 / 12.10 tok/s
-RAPID five-dataset mean latency       88.0 / 111.5 / 113.4 / 127.3 ms/token
+Table 3, RAPID C4, Qwen3-14B/0.6B      54.47 tok/s
+Table 4, RAPID C4, Qwen3-14B/0.6B      51.1 ms/token
+Table 5, RAPID Qwen3-14B/0.6B          4.96 J/token
+RAPID five-dataset mean throughput    52.44 / 29.42 / 43.39 / 25.83 tok/s
+RAPID five-dataset mean latency       49.7 / 63.0 / 64.1 / 72.0 ms/token
 ```
 
 ## Data

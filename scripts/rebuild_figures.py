@@ -188,7 +188,7 @@ def figure8_dynamic_load(output: Path) -> None:
             axis.spines["bottom"].set_linewidth(0.55)
             if column:
                 axis.tick_params(labelleft=False)
-        top.set(ylim=(0, 45), yticks=[0, 20, 40])
+        top.set(ylim=(0, 95), yticks=[0, 40, 80])
         bottom.set(ylim=(0, 6), yticks=[0, 3, 6], xticks=[0, 30, 70, 100])
         top.tick_params(labelbottom=False)
         top.set_title(
@@ -252,8 +252,8 @@ def figure9_controller_response(output: Path) -> None:
     if {row["variant"] for row in rows} != set(variants):
         raise AssertionError("controller_response: variant coverage differs")
     fields = [
-        ("reference_ms", "Reference\n(ms/token)", (0, 35), [10, 20, 30]),
-        ("local_latency_ms", "Local latency\n(ms/token)", (0, 52), [10, 20, 30, 40, 50]),
+        ("reference_ms", "Reference\n(ms/token)", (0, 22), [5, 10, 15, 20]),
+        ("local_latency_ms", "Local latency\n(ms/token)", (0, 30), [10, 20, 30]),
         ("esr_rho", r"ESR $\rho$", (0, 0.9), [0.0, 0.3, 0.6]),
     ]
     figure, axes = plt.subplots(3, 1, figsize=(3.25, 3.95), sharex=True,
@@ -383,8 +383,8 @@ def figure11_parameter_sweeps(output: Path) -> None:
         ylabel="Throughput (tok/s)",
         xticks=[point[0] for point in target],
     )
-    axis.set_ylim(23, 26)
-    axis.set_yticks([23, 24, 25, 26])
+    axis.set_ylim(49, 55)
+    axis.set_yticks([50, 52, 54])
     style.clean_axis(axis)
     style.panel_label(axis, "(b)")
 
@@ -402,8 +402,8 @@ def figure11_parameter_sweeps(output: Path) -> None:
         ylabel="Throughput (tok/s)",
         xticks=[point[0] for point in alpha],
     )
-    axis.set_ylim(23, 26)
-    axis.set_yticks([23, 24, 25, 26])
+    axis.set_ylim(49, 55)
+    axis.set_yticks([50, 52, 54])
     axis.legend(fontsize=7.2)
     style.clean_axis(axis)
     style.panel_label(axis, "(c)")
@@ -428,7 +428,7 @@ def figure11_parameter_sweeps(output: Path) -> None:
         xticks=[point[0] for point in gains],
     )
     axis.set_xticklabels([f"{int(value)}" for value, _ in gains])
-    axis.set_ylim(22, 26)
+    axis.set_ylim(48, 55)
     axis.legend(fontsize=7.2, ncol=2)
     style.clean_axis(axis)
     style.panel_label(axis, "(d)")

@@ -1,26 +1,26 @@
 panel,series,x,tps,x_unit
-fixed_budget,Fixed Budget,8,21.788,tokens
-fixed_budget,Fixed Budget,16,21.798,tokens
-fixed_budget,Fixed Budget,24,21.374,tokens
-fixed_budget,Fixed Budget,32,20.074,tokens
-fixed_budget,Fixed Budget,40,19.891,tokens
-fixed_budget,Fixed Budget,48,17.589,tokens
-fixed_budget,Fixed Budget,56,17.33,tokens
-fixed_budget,Fixed Budget,64,17.078,tokens
-fixed_budget,RAPID,8,24.568,tokens
-fixed_budget,RAPID,64,24.568,tokens
-target_acceptance,Mean,0.6,24.027,ratio
-target_acceptance,Mean,0.65,24.652,ratio
-target_acceptance,Mean,0.7,24.75,ratio
-target_acceptance,Mean,0.75,24.568,ratio
-target_acceptance,Mean,0.8,24.644,ratio
-esr_alpha,Mean,0.3,24.595,ratio
-esr_alpha,Mean,0.5,24.568,ratio
-esr_alpha,Mean,0.7,24.771,ratio
-pid_gain,PID,10,24.937,gain
-pid_gain,PID,20,24.897,gain
-pid_gain,PID,40,24.568,gain
-pid_gain,PID,80,24.586,gain
-pid_gain,PID,160,24.446,gain
-pid_gain,P only,10,24.934,gain
-pid_gain,P only,160,24.934,gain
+fixed_budget,Fixed Budget,8,46.502,tokens
+fixed_budget,Fixed Budget,16,46.524,tokens
+fixed_budget,Fixed Budget,24,45.619,tokens
+fixed_budget,Fixed Budget,32,42.844,tokens
+fixed_budget,Fixed Budget,40,42.454,tokens
+fixed_budget,Fixed Budget,48,37.54,tokens
+fixed_budget,Fixed Budget,56,36.988,tokens
+fixed_budget,Fixed Budget,64,36.45,tokens
+fixed_budget,RAPID,8,52.436,tokens
+fixed_budget,RAPID,64,52.436,tokens
+target_acceptance,Mean,0.6,51.281,ratio
+target_acceptance,Mean,0.65,52.615,ratio
+target_acceptance,Mean,0.7,52.824,ratio
+target_acceptance,Mean,0.75,52.436,ratio
+target_acceptance,Mean,0.8,52.598,ratio
+esr_alpha,Mean,0.3,52.493,ratio
+esr_alpha,Mean,0.5,52.436,ratio
+esr_alpha,Mean,0.7,52.869,ratio
+pid_gain,PID,10,53.223,gain
+pid_gain,PID,20,53.138,gain
+pid_gain,PID,40,52.436,gain
+pid_gain,PID,80,52.474,gain
+pid_gain,PID,160,52.175,gain
+pid_gain,P only,10,53.217,gain
+pid_gain,P only,160,53.217,gain
